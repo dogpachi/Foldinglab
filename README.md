@@ -1,6 +1,8 @@
 # Foldinglab
 폴딩랩 (FoldingLab) - 단백질 접힘과 질병 웹 실험실
-안녕하세요! 생명과학을 공부하다가 단백질 접힘이 너무 신기해서 직접 만들어 본 웹 실험실, 폴딩랩(FoldingLab)입니다.
+
+안녕하세요! 
+생명과학을 공부하다가 단백질 접힘이 너무 신기해서 직접 만들어 본 웹 실험실, 폴딩랩(FoldingLab)입니다.
 
 ![FoldingLab](./og-image.png)
 바로 해보기: https://foldinglab.netlify.app/

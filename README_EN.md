@@ -1,8 +1,10 @@
+[한국어](./README.md) | English
+
 # FoldingLab — English
 
 Hi! I’m a student studying biology, and I created FoldingLab as a personal project while learning about protein folding.
 
-Try it here: https://foldinglab.netlify.app/
+**Try it here:** https://foldinglab.netlify.app/en/
 
 # How it started
 
@@ -42,7 +44,7 @@ I also wanted to show where the model falls short. For example, I included Hunti
 
 FoldingLab is an independent educational project inspired by Foldit. It is not a tool for predicting actual protein structures, conducting scientific research, or diagnosing diseases.
 
-The website is currently available in Korean.
+The website is available in both Korean and English. You can switch between languages at any time.
 
 I’m still learning biology, and building this project has been another way for me to study. Turning biological concepts into interactive experiments made me think more carefully about things I had previously only learned from textbooks.
 

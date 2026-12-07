@@ -313,6 +313,8 @@ button{transition:background .15s,transform .15s,box-shadow .15s}.btn:hover:not(
 .footer-links{display:flex;flex-direction:column;align-items:flex-end;gap:10px}.footer-links a,.reference-card a{color:var(--accent);text-decoration:underline}.reference-card{margin-top:12px;padding:16px;background:var(--surface-2);border:1px solid var(--line);border-radius:14px}.reference-card summary{cursor:pointer;font-size:14px;font-weight:700;color:var(--accent)}.reference-card p{margin-top:12px}.reference-card a{display:block;font-size:13px;line-height:1.6;margin-top:8px}
 @media(max-width:700px){.brandbar{flex-wrap:wrap}.brandbar nav{flex-wrap:wrap}.about-link{padding:8px;font-size:11px}.footer-links{align-items:flex-start}}
 
+
+.lang-switch{display:inline-flex;align-items:center;gap:3px;border:1px solid var(--line);border-radius:10px;padding:3px;white-space:nowrap;font-size:12px}.lang-switch a,.lang-switch span{display:block;padding:6px 8px;border-radius:6px;text-decoration:none;color:var(--muted);font-weight:700}.lang-switch [aria-current]{background:var(--accent);color:white}.lang-switch a:hover{background:var(--accent-soft)}@media(max-width:700px){.lang-switch{font-size:11px}.lang-switch a,.lang-switch span{padding:5px 7px}}
 </style>
 <script type="application/ld+json">
 {
@@ -326,9 +328,12 @@ button{transition:background .15s,transform .15s,box-shadow .15s}.btn:hover:not(
   "url": "https://foldinglab.netlify.app/"
 }
 </script>
+<link rel="alternate" hreflang="ko" href="https://foldinglab.netlify.app/">
+<link rel="alternate" hreflang="en" href="https://foldinglab.netlify.app/en/">
+<link rel="alternate" hreflang="x-default" href="https://foldinglab.netlify.app/">
 </head>
 <body>
-<div id="app"><header class="brandbar"><button class="brand" data-go="home" aria-label="폴딩랩 홈"><span class="brand-mark">⌘</span>FoldingLab<span class="lab-label">INTERACTIVE BIOLOGY</span></button><nav aria-label="주 메뉴"><button data-go="home">연구실</button><button id="nav-puzzles">접기 도전</button><button id="nav-notes">지식 노트</button><a class="about-link" href="/about/">프로젝트 소개</a></nav></header>
+<div id="app"><header class="brandbar"><button class="brand" data-go="home" aria-label="폴딩랩 홈"><span class="brand-mark">⌘</span>FoldingLab<span class="lab-label">INTERACTIVE BIOLOGY</span></button><nav aria-label="주 메뉴"><button data-go="home">연구실</button><button id="nav-puzzles">접기 도전</button><button id="nav-notes">지식 노트</button><a class="about-link" href="/about/">프로젝트 소개</a></nav><div class="lang-switch" aria-label="Language / 언어"><span aria-current="true" lang="ko">한국어</span><a lang="en" hreflang="en" href="/en/">EN</a></div></header>
 
   <!-- ===== 홈 ===== -->
   <section id="scr-home" class="screen active">

@@ -15,13 +15,3 @@
 
 공부하면서 만든 교육용 웹 실험실이라 실제 단백질 구조 예측이나 연구에 쓰는 도구는 아니지만, 단백질 접힘이 궁금하셨던 분들이 가볍게 만져 보며 재미를 느끼셨으면 좋겠습니다. 감사합니다!
 
-
-About FoldingLab
-
-FoldingLab is a free, interactive biology learning platform that explores protein folding, protein misfolding, and related diseases through a simplified 2D HP lattice model.
-
-Inspired by Foldit, it is designed to make protein folding accessible to beginners through hands-on puzzles and eight disease simulations.
-
-This project is intended for educational purposes, not actual protein structure prediction or medical diagnosis.
-
-Try FoldingLab: https://foldinglab.netlify.app/
